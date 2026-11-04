@@ -2,35 +2,47 @@
     "plugins": [
         {
             "name": "web-panel",
-            "version": "1.1.25",
+            "version": "1.1.26",
             "description": "Web-based dashboard for managing the bot through a browser.",
             "author": "wosland",
             "releaseNotes": {
                 "en": {
-                    "asset": "web-panel-v1.1.25-release_en.md",
-                    "size": 602,
-                    "sha256": "39b0d69ceba7e8423cd29e3c48a8f58e4dfe09d5218509a0cc6491ea61d2e0eb"
+                    "asset": "web-panel-v1.1.26-release_en.md",
+                    "size": 378,
+                    "sha256": "28337af570e13466b5c2700df83ec700e6b9c9c972cd3c16cb424896b1086176"
                 },
                 "fr": {
-                    "asset": "web-panel-v1.1.25-release_fr.md",
-                    "size": 812,
-                    "sha256": "a06a33d2c35442fc825a0818f993d6d321628fe10ae545b9eada01c09575f102"
+                    "asset": "web-panel-v1.1.26-release_fr.md",
+                    "size": 476,
+                    "sha256": "07353290650415df921403e930a7a96795ac3cbbdb8c70ef53953ff114bbea0c"
                 }
             },
-            "sha256": "b9d1a1e9f72212d4e882e465d69d3a039e66c1fd9ae53b75c357f33b8e1dc304",
-            "size": 24121467
+            "sha256": "2e66b871925d7f783a7aa961ba9b59a402a7dc364da0df3a718940b428df863d",
+            "size": 24123471
         },
         {
             "name": "player-sync",
-            "version": "1.0.1",
+            "version": "1.0.2",
             "description": "Sync player profiles through your own API connection and import alliance rosters from a member ID.",
             "author": "wosland",
+            "releaseNotes": {
+                "en": {
+                    "asset": "player-sync-v1.0.2-release_en.md",
+                    "size": 314,
+                    "sha256": "3681ae402fc679565fe22d0e08da170fa1b98a33e51fe116814a559dec64227d"
+                },
+                "fr": {
+                    "asset": "player-sync-v1.0.2-release_fr.md",
+                    "size": 428,
+                    "sha256": "669a430df76df24df4be5e1e64c63fe6cc3aeac7d608cdb1b1fdde1231015a91"
+                }
+            },
             "engines": {
                 "bot": ">=1.0.53",
                 "node": ">=22.0.0"
             },
-            "sha256": "6a702c7e7ff740e59c93a574b6be923eeb2cd7843723641cd7bb76aeda94e0d3",
-            "size": 49486
+            "sha256": "b15a2d9e9a81a7e16d265b007db271296052555f72803c5a61dc16caa6bdf275",
+            "size": 51719
         }
     ]
 }
