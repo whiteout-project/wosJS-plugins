@@ -2,23 +2,23 @@
     "plugins": [
         {
             "name": "web-panel",
-            "version": "1.1.26",
+            "version": "1.1.27",
             "description": "Web-based dashboard for managing the bot through a browser.",
             "author": "wosland",
             "releaseNotes": {
                 "en": {
-                    "asset": "web-panel-v1.1.26-release_en.md",
-                    "size": 378,
-                    "sha256": "28337af570e13466b5c2700df83ec700e6b9c9c972cd3c16cb424896b1086176"
+                    "asset": "web-panel-v1.1.27-release_en.md",
+                    "size": 246,
+                    "sha256": "38a018271496b458f8b4972b5a926cafc37bd99d351332a9b85a3ce5c2115942"
                 },
                 "fr": {
-                    "asset": "web-panel-v1.1.26-release_fr.md",
-                    "size": 476,
-                    "sha256": "07353290650415df921403e930a7a96795ac3cbbdb8c70ef53953ff114bbea0c"
+                    "asset": "web-panel-v1.1.27-release_fr.md",
+                    "size": 311,
+                    "sha256": "c2e11d82fc74e090c829327f50050d211aacc35c033e212b12d6d35d669bd9f6"
                 }
             },
-            "sha256": "2e66b871925d7f783a7aa961ba9b59a402a7dc364da0df3a718940b428df863d",
-            "size": 24123471
+            "sha256": "11318381486a480a7404738ac972cdbc64c6a09ff46a5ae12ba4b56bace54868",
+            "size": 24123888
         },
         {
             "name": "player-sync",
